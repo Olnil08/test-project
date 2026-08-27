@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bob3qufke7xik"]
+
+[ext_resource type="Texture2D" uid="uid://d0lbhv263nh2v" path="res://Assets spel uppstart/PNG/Lasers/laserRed07.png" id="1_xmihv"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rgx04"]
+radius = 4.0
+height = 36.0
+
+[node name="Laser" type="Area2D" unique_id=2035564408]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=292850995]
+position = Vector2(-1, -5)
+texture = ExtResource("1_xmihv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1705235014]
+position = Vector2(-1, -5)
+shape = SubResource("CapsuleShape2D_rgx04")

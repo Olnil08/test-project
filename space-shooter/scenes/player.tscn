@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://drnd536jliu7w"]
+
+[ext_resource type="Texture2D" uid="uid://bd73x2et5qryu" path="res://Assets spel uppstart/PNG/playerShip1_red.png" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://bv2fyegp1kq4p" path="res://scenes/player.gd" id="1_g2els"]
+
+[node name="Player" type="CharacterBody2D" unique_id=344489214]
+script = ExtResource("1_g2els")
+
+[node name="PlayerImage" type="Sprite2D" parent="." unique_id=1642990423]
+position = Vector2(0, -1)
+texture = ExtResource("1_3vyb7")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1890014830]
+polygon = PackedVector2Array(-8, -37, 8, -37, 12, -12, 35, 1, 41, -1, 45, -7, 49, -6, 47, 24, 43, 22, 43, 19, 13, 27, 8, 37, -7, 37, -14, 27, -36, 22, -42, 19, -42, 23, -45, 24, -46, 23, -49, -6, -45, -7, -40, -2, -36, 1, -12, -13)

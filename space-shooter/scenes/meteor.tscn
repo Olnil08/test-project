@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bntw2ledr3krx"]
+
+[ext_resource type="Script" uid="uid://bpfhuy3mfwgd6" path="res://scenes/meteor.gd" id="1_pxso2"]
+[ext_resource type="Texture2D" uid="uid://dx6tij318af0k" path="res://Assets spel uppstart/PNG/Meteors/meteorBrown_med1.png" id="1_tcwo0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rgx04"]
+radius = 14.0
+
+[node name="Meteor" type="Area2D" unique_id=973206474]
+script = ExtResource("1_pxso2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=436032191]
+position = Vector2(1.000001, 1)
+scale = Vector2(0.7732559, 0.6802325)
+texture = ExtResource("1_tcwo0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=93890198]
+shape = SubResource("CircleShape2D_rgx04")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

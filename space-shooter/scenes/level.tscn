@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://cn2n5juwibdc6"]
+
+[ext_resource type="Texture2D" uid="uid://ro7o8bq6sy6v" path="res://Assets spel uppstart/Backgrounds/darkPurple.png" id="1_w8frs"]
+[ext_resource type="PackedScene" uid="uid://drnd536jliu7w" path="res://scenes/player.tscn" id="2_mx8sn"]
+[ext_resource type="PackedScene" uid="uid://bntw2ledr3krx" path="res://scenes/meteor.tscn" id="3_ppgk2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rgx04"]
+size = Vector2(81, 720)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5ds2j"]
+size = Vector2(1413, 80.5)
+
+[node name="Level" type="Node2D" unique_id=324372105]
+
+[node name="BG" type="Sprite2D" parent="." unique_id=1384145531]
+position = Vector2(642.5, 360)
+scale = Vector2(5.0507813, 3.0546875)
+texture = ExtResource("1_w8frs")
+
+[node name="Player" parent="." unique_id=376864143 instance=ExtResource("2_mx8sn")]
+
+[node name="Meteor" parent="." unique_id=388789137 instance=ExtResource("3_ppgk2")]
+position = Vector2(276, 354.00003)
+scale = Vector2(3, 3)
+
+[node name="Borders" type="Node2D" parent="." unique_id=1730323900]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Borders" unique_id=1478306250]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/StaticBody2D" unique_id=550726432]
+position = Vector2(1322, 358)
+shape = SubResource("RectangleShape2D_rgx04")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Borders" unique_id=1758700607]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/StaticBody2D3" unique_id=1409368486]
+position = Vector2(634.5, -40.75)
+shape = SubResource("RectangleShape2D_5ds2j")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="Borders" unique_id=919576103]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/StaticBody2D4" unique_id=2067196088]
+position = Vector2(649, 758)
+shape = SubResource("RectangleShape2D_5ds2j")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Borders" unique_id=1467333342]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/StaticBody2D2" unique_id=1906977201]
+position = Vector2(-40, 363)
+shape = SubResource("RectangleShape2D_rgx04")
